@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مكتبتي - موقع القراءة</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- الهيدر -->
+    <header class="header">
+        <div class="container header-content">
+            <h1 class="logo">📚 مكتبتي</h1>
+            <nav class="nav">
+                <a href="#home">الرئيسية</a>
+                <a href="#books">الكتب</a>
+                <a href="#about">حول</a>
+                <button id="themeToggle" class="theme-btn">🌙</button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- قسم الترحيب -->
+    <section id="home" class="hero">
+        <div class="container">
+            <h2>مرحباً بك في مكتبتك الرقمية</h2>
+            <p>اكتشف، اقرأ، واستمتع بمجموعة من أفضل الكتب</p>
+            <div class="search-box">
+                <input type="text" id="searchInput" placeholder="🔍 ابحث عن كتاب...">
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم الكتب -->
+    <section id="books" class="books-section">
+        <div class="container">
+            <h2 class="section-title">📖 الكتب المتوفرة</h2>
+            <div class="filter-bar">
+                <button class="filter-btn active" data-category="all">الكل</button>
+                <button class="filter-btn" data-category="رواية">روايات</button>
+                <button class="filter-btn" data-category="علمي">علمي</button>
+                <button class="filter-btn" data-category="تاريخ">تاريخ</button>
+                <button class="filter-btn" data-category="تنمية">تنمية ذاتية</button>
+            </div>
+            <div id="booksGrid" class="books-grid"></div>
+        </div>
+    </section>
+
+    <!-- نافذة القراءة (Modal) -->
+    <div id="readerModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 id="modalTitle">عنوان الكتاب</h3>
+                <button id="closeModal" class="close-btn">✕</button>
+            </div>
+            <div class="modal-body">
+                <div id="modalContent"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- الفوتر -->
+    <footer class="footer">
+        <div class="container">
+            <p>© 2024 مكتبتي - جميع الحقوق محفوظة</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
